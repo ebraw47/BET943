@@ -4,8 +4,8 @@
 
 :root {
   --foreground-rgb: 255, 255, 255;
-  --background-start-rgb: 5, 11, 10;
-  --background-end-rgb: 2, 6, 5;
+  --background-start-rgb: 12, 8, 22;
+  --background-end-rgb: 8, 5, 16;
 }
 
 body {
@@ -17,12 +17,33 @@ body {
     )
     rgb(var(--background-start-rgb));
   font-family: var(--font-poppins), Poppins, system-ui, sans-serif;
+  padding-bottom: calc(3.35rem + env(safe-area-inset-bottom, 0px));
 }
 
 /* Prevent CLS by ensuring images don't shift layout */
 img {
   max-width: 100%;
   height: auto;
+}
+
+.brand-logo,
+.brand-logo img {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.brand-logo:focus,
+.brand-logo img:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.brand-logo:focus-visible {
+  outline: 2px solid #f020c8;
+  outline-offset: 3px;
 }
 
 /* Prevent layout shift for footer - reserve space, contain layout */
@@ -73,14 +94,312 @@ section.overflow-visible {
   contain: none;
 }
 
+.hero-download-btn {
+  width: 100%;
+  border-radius: 1.15rem;
+  padding: 1rem 1.4rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+.hero-fill {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.hero-fill__sizes,
+.hero-fill__about {
+  border: 1px solid rgba(240, 32, 200, 0.28);
+  background: rgba(22, 16, 36, 0.88);
+  border-radius: 1.15rem;
+}
+
+.hero-fill__trust,
+.hero-fill__sizes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.hero-fill__trust {
+  gap: 0.45rem;
+}
+
+.hero-fill__trust-item,
+.hero-fill__size-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  padding: 0.7rem 0.35rem;
+  text-align: center;
+  min-width: 0;
+}
+
+.hero-fill__trust-item {
+  border: 1px solid rgba(240, 32, 200, 0.38);
+  background: rgba(22, 16, 36, 0.92);
+  border-radius: 1rem;
+  padding: 0.62rem 0.3rem 0.58rem;
+}
+
+.hero-fill__size-item + .hero-fill__size-item {
+  border-left: 1px solid rgba(240, 32, 200, 0.18);
+}
+
+.hero-fill__icon {
+  display: inline-flex;
+  color: #f020c8;
+  margin-bottom: 0.15rem;
+}
+
+.hero-fill__icon svg,
+.hero-fill__shield svg,
+.hero-fill__verified svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.hero-fill__trust-item strong,
+.hero-fill__size-item strong {
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.hero-fill__trust-item span,
+.hero-fill__size-item span {
+  color: #b9a8c8;
+  font-size: 0.64rem;
+  line-height: 1.2;
+}
+
+.hero-fill__about {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.85rem 0.8rem;
+}
+
+.hero-fill__shield {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 0.9rem;
+  background: rgba(88, 28, 135, 0.45);
+  color: #d8b4fe;
+  flex-shrink: 0;
+}
+
+.hero-fill__shield svg {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.hero-fill__about p {
+  margin: 0;
+  color: #f3eef8;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.hero-fill__about p span {
+  color: #f020c8;
+  font-weight: 700;
+}
+
+.hero-fill__about em {
+  display: inline-flex;
+  margin-top: 0.45rem;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #d6cbe3;
+  font-size: 0.72rem;
+  font-style: normal;
+}
+
+.hero-fill__cta {
+  width: 100%;
+}
+
+.hero-fill__verified {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0;
+  color: #cbb8dc;
+  font-size: 0.78rem;
+}
+
+.hero-fill__verified svg {
+  color: #f020c8;
+  width: 1rem;
+  height: 1rem;
+}
+
+.hero-fill__size-item {
+  flex-direction: row;
+  text-align: left;
+  gap: 0.4rem;
+  padding: 0.7rem 0.45rem;
+}
+
+.hero-fill__size-item > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.hero-fill__size-item strong {
+  font-size: 0.68rem;
+}
+
+.hero-fill__meta {
+  margin: 0;
+  border: 1px solid rgba(240, 32, 200, 0.28);
+  background: rgba(22, 16, 36, 0.88);
+  border-radius: 999px;
+  padding: 0.55rem 0.8rem;
+  text-align: center;
+  color: #f020c8;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.official-size-pill {
+  width: 100%;
+  border-radius: 999px;
+  border: 1px solid rgba(240, 32, 200, 0.5);
+  background: rgba(22, 16, 36, 0.8);
+  padding: 0.7rem 0.45rem;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #f020c8;
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .mobile-first-hero {
+    min-height: calc(100svh - 3.35rem - 3.45rem);
+    display: flex;
+    flex-direction: column;
+    padding-top: 0.7rem;
+    padding-bottom: 0.55rem;
+  }
+
+  .mobile-first-hero__frame,
+  .mobile-first-hero__stack {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .mobile-first-hero__stack {
+    justify-content: flex-start;
+    gap: 0.65rem;
+  }
+
+  .mobile-first-hero .hero-fill {
+    flex: 1 1 auto;
+    justify-content: space-between;
+    gap: 0.55rem;
+  }
+
+  .mobile-first-hero h1 {
+    font-size: 1.45rem;
+    line-height: 1.08;
+  }
+
+  .mobile-first-hero .hero-apk-line {
+    white-space: nowrap;
+  }
+
+  .mobile-first-hero__logo {
+    width: 34%;
+    max-width: 108px;
+  }
+
+  .mobile-first-hero__stack > div {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-download-btn {
+    width: auto;
+    min-width: 18rem;
+    padding: 0.95rem 1.8rem;
+    font-size: 1rem;
+  }
+
+  .hero-fill {
+    margin-top: 1.5rem;
+    gap: 1rem;
+  }
+
+  .hero-fill__trust-item strong,
+  .hero-fill__size-item strong {
+    font-size: 0.8rem;
+  }
+
+  .hero-fill__trust-item span,
+  .hero-fill__size-item span,
+  .hero-fill__about p {
+    font-size: 0.95rem;
+  }
+
+  .hero-fill__cta {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .mobile-first-hero h1 {
+    font-size: 1.28rem;
+  }
+
+  .mobile-first-hero__logo {
+    width: 32%;
+    max-width: 96px;
+  }
+
+  .hero-fill__about p {
+    font-size: 0.78rem;
+  }
+
+  .hero-fill__trust-item,
+  .hero-fill__size-item {
+    padding: 0.5rem 0.25rem;
+  }
+}
+
+.download-btn,
+.download-btn span,
+.download-btn svg {
+  color: #fff;
+}
+
 .download-btn {
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  background: linear-gradient(135deg, #d4f56a 0%, #A8E63A 42%, #7ec412 100%);
+  background: linear-gradient(135deg, #ff6ae0 0%, #F020C8 42%, #b01090 100%);
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.35) inset,
-    0 8px 24px rgba(168, 230, 58, 0.28),
+    0 8px 24px rgba(240, 32, 200, 0.32),
     0 2px 6px rgba(0, 0, 0, 0.25);
   transition:
     transform 0.25s ease,
@@ -114,7 +433,7 @@ section.overflow-visible {
   filter: brightness(1.05);
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.45) inset,
-    0 12px 32px rgba(168, 230, 58, 0.4),
+    0 12px 32px rgba(240, 32, 200, 0.42),
     0 4px 10px rgba(0, 0, 0, 0.28);
 }
 
@@ -168,7 +487,7 @@ section.overflow-visible {
 }
 
 .stat-card {
-  background: rgba(5, 11, 10, 0.92);
+  background: rgba(12, 8, 22, 0.92);
   border-radius: 0.75rem;
   padding: 1.5rem;
   transition: all 0.3s ease;
@@ -188,7 +507,7 @@ section.overflow-visible {
 .screenshot-gallery {
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
-  scrollbar-color: #A8E63A transparent;
+  scrollbar-color: #F020C8 transparent;
 }
 
 .screenshot-gallery::-webkit-scrollbar {
@@ -196,13 +515,85 @@ section.overflow-visible {
 }
 
 .screenshot-gallery::-webkit-scrollbar-thumb {
-  background: #A8E63A;
+  background: #F020C8;
   border-radius: 999px;
 }
 
-/* GoGame Guides & FAQs — grow on hover */
-.gogame-guide-card,
-.gogame-faq-card {
+/* Sticky Download + Instant Play */
+.sticky-cta {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  border-top: 1px solid rgba(240, 32, 200, 0.28);
+  background: rgba(12, 8, 22, 0.96);
+  backdrop-filter: blur(12px);
+  padding: 0.38rem 0.6rem calc(0.38rem + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -8px 22px rgba(0, 0, 0, 0.35);
+}
+
+.sticky-cta__inner {
+  display: flex;
+  gap: 0.45rem;
+  max-width: 28rem;
+  margin: 0 auto;
+}
+
+.sticky-cta__btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 2.15rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+.sticky-cta__icon {
+  width: 0.9rem;
+  height: 0.9rem;
+  flex-shrink: 0;
+}
+
+.sticky-cta__btn--download {
+  color: #fff;
+  background: linear-gradient(135deg, #ff6ae0 0%, #f020c8 42%, #b01090 100%);
+  box-shadow: 0 4px 12px rgba(240, 32, 200, 0.28);
+}
+
+.sticky-cta__btn--play {
+  color: #fff;
+  background: linear-gradient(135deg, #ff8ae8 0%, #f020c8 48%, #c418a4 100%);
+  box-shadow: 0 4px 12px rgba(240, 32, 200, 0.24);
+}
+
+.sticky-cta__btn:hover {
+  filter: brightness(1.06);
+}
+
+.sticky-cta__btn:active {
+  transform: scale(0.98);
+}
+
+body.mobile-menu-open .sticky-cta {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .sticky-cta__btn {
+    min-height: 2.35rem;
+    font-size: 0.82rem;
+  }
+}
+
+/* BET943 Guides & FAQs — grow on hover */
+.bet943-guide-card,
+.bet943-faq-card {
   transform: scale(1);
   transform-origin: center center;
   transition:
@@ -212,19 +603,19 @@ section.overflow-visible {
   will-change: transform;
 }
 
-.gogame-guide-card:hover,
-.gogame-faq-card:hover {
+.bet943-guide-card:hover,
+.bet943-faq-card:hover {
   transform: scale(1.08);
   box-shadow: 0 16px 32px rgba(0, 0, 0, 0.35);
   z-index: 2;
-  border-color: #A8E63A;
+  border-color: #F020C8;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .gogame-guide-card,
-  .gogame-guide-card:hover,
-  .gogame-faq-card,
-  .gogame-faq-card:hover {
+  .bet943-guide-card,
+  .bet943-guide-card:hover,
+  .bet943-faq-card,
+  .bet943-faq-card:hover {
     transform: none;
   }
 }

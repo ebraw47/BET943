@@ -1,16 +1,12 @@
 import { NextResponse } from 'next/server';
 
-const baseUrl = 'https://gogame-pk.pk';
+const baseUrl = 'https://bet943.cc';
 
 const blogSlugs = [
-  'gogame-app-review-2026',
-  'how-to-download-install-gogame-apk-pakistan',
-  'create-gogame-account-and-login',
-  'gogame-deposit-jazzcash-easypaisa-guide',
-  'gogame-withdraw-money-guide',
-  'gogame-welcome-bonus-guide',
-  'is-gogame-safe-legal-pakistan',
-  'how-to-use-gogame-app-pakistan-guide',
+  'bet943-app-review-2026',
+  'bet943-bonus-vip-guide',
+  'is-bet943-safe-legal-pakistan',
+  'how-to-use-bet943-app-pakistan-guide',
 ];
 
 export async function GET() {
@@ -32,86 +28,102 @@ export async function GET() {
       priority: 1.0,
       images: [
         {
-          loc: '/gogame-hero-logo.webp',
-          title: 'GoGame Logo',
-          caption: 'GoGame gaming APK for Pakistan',
+          loc: '/bet943-game-logo.webp',
+          title: 'BET943 Logo',
+          caption: 'BET943 gaming APK for Pakistan',
         },
         {
-          loc: '/gogame-lobby-v2.webp',
-          title: 'GoGame Lobby',
-          caption: 'GoGame game lobby screen',
+          loc: '/bet943-game-home-screen.webp',
+          title: 'BET943 Lobby',
+          caption: 'BET943 game lobby screen',
         },
       ],
     },
     {
-      url: '/download-gogame',
+      url: '/download-bet943',
       lastMod: now,
       changeFreq: 'weekly',
       priority: 0.9,
       images: [
         {
-          loc: '/gogame-register.webp',
-          title: 'GoGame Register',
-          caption: 'Register screen in the GoGame Android app',
+          loc: '/bet943-game-logo.webp',
+          title: 'Download BET943',
+          caption: 'Download BET943 APK for Android',
         },
         {
-          loc: '/gogame-login.webp',
-          title: 'GoGame Login',
-          caption: 'Login screen in the GoGame Android app',
+          loc: '/bet943-game-download-app-size.webp',
+          title: 'BET943 App Size',
+          caption: 'BET943 download prompt: Speed App 6.6MB and Native App 68.7MB',
         },
       ],
     },
     {
-      url: '/deposit-money-in-gogame',
+      url: '/bet943-register',
       lastMod: now,
       changeFreq: 'weekly',
       priority: 0.9,
       images: [
         {
-          loc: '/gogame-deposit.webp',
-          title: 'GoGame Deposit',
-          caption: 'Deposit money in GoGame with JazzCash or EasyPaisa',
-        },
-        {
-          loc: '/gogame-deposit-guide-1.webp',
-          title: 'GoGame EasyPaisa Deposit Guide Step 1',
-          caption: 'Copy the receiving account for a GoGame deposit',
-        },
-        {
-          loc: '/gogame-deposit-guide-6.webp',
-          title: 'GoGame EasyPaisa TID Receipt',
-          caption: 'Copy the Transaction ID after EasyPaisa payment',
-        },
-        {
-          loc: '/gogame-deposit-guide-final.webp',
-          title: 'GoGame Deposit Submitted',
-          caption: 'GoGame deposit order submitted successfully',
+          loc: '/bet943-game-register.webp',
+          title: 'BET943 Register',
+          caption: 'Register screen in the BET943 Android app',
         },
       ],
     },
     {
-      url: '/withdraw-money-from-gogame',
+      url: '/bet943-login',
       lastMod: now,
       changeFreq: 'weekly',
       priority: 0.9,
       images: [
         {
-          loc: '/gogame-withdraw.webp',
-          title: 'GoGame Withdraw',
-          caption: 'Withdraw money from GoGame to JazzCash or EasyPaisa',
+          loc: '/bet943-game-login.webp',
+          title: 'BET943 Login',
+          caption: 'Login screen in the BET943 Android app',
         },
       ],
     },
     {
-      url: '/gogame-for-pc',
+      url: '/deposit-money-in-bet943',
       lastMod: now,
       changeFreq: 'weekly',
       priority: 0.9,
       images: [
         {
-          loc: '/gogame-hero-logo.webp',
-          title: 'GoGame for PC',
-          caption: 'Play GoGame on PC using an Android emulator',
+          loc: '/bet943-game-deposit.webp',
+          title: 'BET943 Deposit',
+          caption: 'Deposit money in BET943 with EasyPaisa, bank or USDT',
+        },
+        {
+          loc: '/bet943-game-usdt-deposit-guide.webp',
+          title: 'BET943 USDT Deposit Guide',
+          caption: 'USDT TRC20 deposit instructions in BET943',
+        },
+      ],
+    },
+    {
+      url: '/withdraw-money-from-bet943',
+      lastMod: now,
+      changeFreq: 'weekly',
+      priority: 0.9,
+      images: [
+        {
+          loc: '/bet943-game-withdrawal-accounts.webp',
+          title: 'BET943 Withdraw',
+          caption: 'Withdraw from BET943 to JazzCash, EasyPaisa or bank',
+        },
+      ],
+    },
+    {
+      url: '/bet943-for-pc',
+      lastMod: now,
+      changeFreq: 'weekly',
+      priority: 0.8,
+      images: [
+        {
+          loc: '/bet943-game-logo.webp',
+          title: 'BET943 for PC',
+          caption: 'Play BET943 on PC using an Android emulator',
         },
       ],
     },
@@ -122,9 +134,9 @@ export async function GET() {
       priority: 0.7,
       images: [
         {
-          loc: '/gogame-hero-logo.webp',
-          title: 'About GoGame',
-          caption: 'About the GoGame guide site',
+          loc: '/bet943-game-logo.webp',
+          title: 'About BET943',
+          caption: 'About the BET943 guide site',
         },
       ],
     },
@@ -136,8 +148,8 @@ export async function GET() {
       images: [
         {
           loc: '/feature/og-image.webp',
-          title: 'GoGame Blog',
-          caption: 'Guides and tutorials for GoGame',
+          title: 'BET943 Blog',
+          caption: 'Guides and reviews for BET943',
         },
       ],
     },
@@ -148,9 +160,9 @@ export async function GET() {
       priority: 0.7,
       images: [
         {
-          loc: '/gogame-support.webp',
-          title: 'GoGame Support',
-          caption: 'Contact GoGame support',
+          loc: '/bet943-game-customer-support.webp',
+          title: 'BET943 Support',
+          caption: 'Contact BET943 support',
         },
       ],
     },

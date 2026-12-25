@@ -7,14 +7,15 @@ const BlogCategoryDropdown = () => {
   const [isOpen, setIsOpen] = useState(false);
   
   const categories = [
-    { name: 'Account & Login', href: '/blog/create-gogame-account-and-login' },
-    { name: 'Download & Install', href: '/blog/how-to-download-install-gogame-apk-pakistan' },
-    { name: 'Deposit Guide', href: '/blog/gogame-deposit-jazzcash-easypaisa-guide' },
-    { name: 'Withdraw Guide', href: '/blog/gogame-withdraw-money-guide' },
-    { name: 'Bonuses', href: '/blog/gogame-welcome-bonus-guide' },
-    { name: 'App Review', href: '/blog/gogame-app-review-2026' },
-    { name: 'Safety', href: '/blog/is-gogame-safe-legal-pakistan' },
-    { name: 'Beginner Guide', href: '/blog/how-to-use-gogame-app-pakistan-guide' },
+    { name: 'App Review', href: '/blog/bet943-app-review-2026' },
+    { name: 'Bonuses, VIP & SVIP', href: '/blog/bet943-bonus-vip-guide' },
+    { name: 'Safety', href: '/blog/is-bet943-safe-legal-pakistan' },
+    { name: 'Beginner Guide', href: '/blog/how-to-use-bet943-app-pakistan-guide' },
+    { name: 'Download APK', href: '/download-bet943' },
+    { name: 'Register', href: '/bet943-register' },
+    { name: 'Login', href: '/bet943-login' },
+    { name: 'Deposit Guide', href: '/deposit-money-in-bet943' },
+    { name: 'Withdraw Guide', href: '/withdraw-money-from-bet943' },
   ];
 
   return (
@@ -56,4 +57,4 @@ const BlogCategoryDropdown = () => {
   );
 };
 
-export default BlogCategoryDropdown; 
+export default BlogCategoryDropdown;

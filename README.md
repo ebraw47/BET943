@@ -1,6 +1,6 @@
-# GoGame — Official Pakistan APK Guide
+# BET943 — Official Pakistan APK Guide
 
-Brand website for **GoGame** at [gogame-pk.pk](https://gogame-pk.pk).
+Brand website for **BET943** at [bet943.cc](https://bet943.cc).
 
 ## Scripts
 
@@ -12,6 +12,7 @@ npm start
 
 ## Brand
 
-- Site: `https://gogame-pk.pk`
-- Sitemap index: `https://gogame-pk.pk/sitemap-index.xml`
+- Site: `https://bet943.cc`
+- Sitemap index: `https://bet943.cc/sitemap-index.xml`
 - Referral / register: set via `NEXT_PUBLIC_DOWNLOAD_URL` (defaults in `src/lib/constants.ts`)
+- Site URL override: `NEXT_PUBLIC_SITE_URL`

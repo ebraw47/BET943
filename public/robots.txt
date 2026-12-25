@@ -1,24 +1,22 @@
-# robots.txt for gogame-pk.pk
+# robots.txt for bet943.cc
 
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-Allow: /download-gogame
-Allow: /deposit-money-in-gogame
-Allow: /withdraw-money-from-gogame
-Allow: /gogame-for-pc
+Allow: /download-bet943
+Allow: /bet943-register
+Allow: /bet943-login
+Allow: /deposit-money-in-bet943
+Allow: /withdraw-money-from-bet943
+Allow: /bet943-for-pc
 Allow: /about-us
 Allow: /blog
-Allow: /blog/gogame-app-review-2026
-Allow: /blog/how-to-download-install-gogame-apk-pakistan
-Allow: /blog/create-gogame-account-and-login
-Allow: /blog/gogame-deposit-jazzcash-easypaisa-guide
-Allow: /blog/gogame-withdraw-money-guide
-Allow: /blog/gogame-welcome-bonus-guide
-Allow: /blog/is-gogame-safe-legal-pakistan
-Allow: /blog/how-to-use-gogame-app-pakistan-guide
+Allow: /blog/bet943-app-review-2026
+Allow: /blog/bet943-bonus-vip-guide
+Allow: /blog/is-bet943-safe-legal-pakistan
+Allow: /blog/how-to-use-bet943-app-pakistan-guide
 Allow: /contact-us
 Allow: /privacy
 Allow: /disclaimer
@@ -65,7 +63,7 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://gogame-pk.pk/index.xml
-Sitemap: https://gogame-pk.pk/sitemap-index.xml
-Sitemap: https://gogame-pk.pk/sitemap.xml
-Sitemap: https://gogame-pk.pk/image-sitemap.xml
+Sitemap: https://bet943.cc/index.xml
+Sitemap: https://bet943.cc/sitemap-index.xml
+Sitemap: https://bet943.cc/sitemap.xml
+Sitemap: https://bet943.cc/image-sitemap.xml

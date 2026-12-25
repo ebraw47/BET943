@@ -12,11 +12,11 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   keywords: [
-    'GoGame disclaimer',
+    'BET943 disclaimer',
     'legal disclaimer',
     'responsible gaming',
     'gaming risk warning',
-    'GoGame 18+',
+    'BET943 18+',
   ],
   openGraph: {
     title: TITLE,
@@ -169,11 +169,11 @@ export default function Disclaimer() {
                   Scammers impersonate gaming apps and support teams. Never pay a &quot;release fee&quot;
                   or &quot;tax&quot; to withdraw, never install an APK sent by a stranger, and only trust
                   the official download link on this site. See our{' '}
-                  <Link href="/withdraw-money-from-gogame" className="text-accent hover:underline">
+                  <Link href="/withdraw-money-from-bet943" className="text-accent hover:underline">
                     withdraw guide
                   </Link>{' '}
                   and{' '}
-                  <Link href="/blog/is-gogame-safe-legal-pakistan" className="text-accent hover:underline">
+                  <Link href="/blog/is-bet943-safe-legal-pakistan" className="text-accent hover:underline">
                     safety guide
                   </Link>
                   .

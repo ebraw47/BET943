@@ -29,7 +29,7 @@ export default function DownloadButton({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Download ${BRAND_NAME} APK for Android`}
-      className={`download-btn inline-flex w-fit max-w-full items-center justify-center font-bold tracking-wide text-[#0a1f1c] ${sizeClasses[size]} ${className}`}
+      className={`download-btn inline-flex w-fit max-w-full items-center justify-center font-bold tracking-wide text-white ${sizeClasses[size]} ${className}`}
     >
       <svg
         className={`download-icon flex-shrink-0 ${svgSizeClasses[size]}`}

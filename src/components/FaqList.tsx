@@ -17,11 +17,7 @@ export default function FaqList({ faqs }: { faqs: FaqItem[] }) {
         return (
           <div
             key={item.q}
-            className="gogame-faq-card bg-secondary rounded-xl border border-gray-800 p-5"
-            onMouseEnter={() => setOpenIndex(index)}
-            onMouseLeave={() => setOpenIndex(null)}
-            onFocus={() => setOpenIndex(index)}
-            onBlur={() => setOpenIndex(null)}
+            className="bet943-faq-card bg-secondary rounded-xl border border-gray-800 p-5"
           >
             <button
               type="button"

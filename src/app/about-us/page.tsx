@@ -12,17 +12,17 @@ import {
 
 const PAGE_URL = `${SITE_URL}/about-us`;
 const TITLE = `About ${BRAND_NAME}: Pakistan Gaming APK Guide`;
-const DESCRIPTION = `Learn about ${BRAND_NAME} on ${SITE_DOMAIN}: independent guides for download, JazzCash & EasyPaisa deposits, withdrawals and safe play for adults 18+ in Pakistan.`;
+const DESCRIPTION = `Learn about ${BRAND_NAME} on ${SITE_DOMAIN}: independent guides for download, EasyPaisa, bank & USDT deposits, withdrawals and safe play for adults 18+ in Pakistan.`;
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | ${BRAND_NAME}` },
   description: DESCRIPTION,
   keywords: [
-    'about GoGame',
-    'GoGame Pakistan',
-    'GoGame APK guide',
-    'GoGame support',
-    'gogame-pk.pk',
+    'about BET943',
+    'BET943 Pakistan',
+    'BET943 APK guide',
+    'BET943 support',
+    'bet943.cc',
   ],
   robots: {
     index: true,
@@ -45,8 +45,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: `${SITE_URL}/feature/og-image.webp`,
-        width: 1200,
-        height: 630,
+        width: 512,
+        height: 512,
         alt: `About ${BRAND_NAME}`,
       },
     ],
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
 const values = [
   {
     title: 'Clear, practical guides',
-    text: 'Step-by-step help for download, registration, deposits with TID and QR, and withdrawals, written for Pakistani players.',
+    text: 'Step-by-step help for download, registration, login, EasyPaisa, bank and USDT deposits, and withdrawals, written for Pakistani players.',
   },
   {
     title: 'Safety first',
@@ -87,7 +87,7 @@ export default function AboutPage() {
       name: BRAND_NAME,
       url: SITE_URL,
       logo: `${SITE_URL}${LOGO_PATH}`,
-      description: `${BRAND_NAME} guide site for Pakistan: download, JazzCash and EasyPaisa deposits and withdrawals, and responsible play for adults 18+.`,
+      description: `${BRAND_NAME} guide site for Pakistan: download, EasyPaisa, bank and USDT deposits and withdrawals, and responsible play for adults 18+.`,
       areaServed: { '@type': 'Country', name: 'Pakistan' },
     },
   };
@@ -111,7 +111,7 @@ export default function AboutPage() {
           <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12 mb-12">
             <div className="flex flex-col md:flex-row items-center gap-10 md:gap-14">
               <div className="w-full md:w-1/3 flex-shrink-0 flex justify-center md:justify-start">
-                <Link href="/" className="block">
+                <Link href="/" className="block" aria-label={`${BRAND_NAME} homepage`}>
                   <div className="relative w-[240px] h-[240px] md:w-[280px] md:h-[280px] mx-auto md:mx-0 rounded-lg overflow-hidden bg-primary">
                     <Image
                       src={LOGO_PATH}
@@ -135,12 +135,12 @@ export default function AboutPage() {
                   <Link href="/" className="text-accent hover:underline font-semibold">
                     {BRAND_NAME}
                   </Link>
-                  , a real-money gaming app used by players in Pakistan with JazzCash and EasyPaisa wallets.
-                  We explain how to download it safely, fund your wallet, cash out and stay protected.
+                  , a real-money gaming app used by players in Pakistan with EasyPaisa, bank and USDT wallets.
+                  We explain how to download it safely, register, log in, fund your wallet, cash out and stay protected.
                 </p>
                 <p className="text-lg text-gray-300 leading-relaxed">
                   Ready to start? Begin with our{' '}
-                  <Link href="/download-gogame" className="text-accent hover:underline font-semibold">
+                  <Link href="/download-bet943" className="text-accent hover:underline font-semibold">
                     install guide
                   </Link>
                   .

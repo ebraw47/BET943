@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Page Not Found - GoGame',
-  description: 'The page you are looking for does not exist. Return to the GoGame homepage.',
+  title: { absolute: 'Page Not Found | BET943' },
+  description: 'The page you are looking for does not exist. Return to the BET943 homepage.',
   robots: {
     index: false,
     follow: true,
@@ -18,12 +18,12 @@ export default function NotFound() {
       <p className="text-lg mb-8 text-gray-300 max-w-lg mx-auto">
         The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
       </p>
-      <Link 
+      <Link
         href="/"
-        className="bg-accent hover:bg-accent-hover text-[#050b0a] font-bold py-3 px-8 rounded-full inline-flex items-center transition-all shadow-lg hover:shadow-xl"
+        className="bg-accent hover:bg-accent/90 text-white font-bold py-3 px-8 rounded-full inline-flex items-center transition-all shadow-lg hover:shadow-xl"
       >
         Return to Homepage
       </Link>
     </div>
   );
-} 
+}

@@ -2,126 +2,89 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://gogame-pk.pk/</loc>
+    <loc>https://bet943.cc/</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-hero-logo.webp</image:loc>
-      <image:title>GoGame Hero Logo</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Hero Logo</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
+      <image:title>BET943 Logo</image:title>
+      <image:caption>BET943 Pakistan APK: official logo</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-lobby-v2.webp</image:loc>
-      <image:title>GoGame Lobby</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Lobby</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-home-screen.webp</image:loc>
+      <image:title>BET943 Lobby</image:title>
+      <image:caption>BET943 Pakistan APK: game lobby</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-vip.webp</image:loc>
-      <image:title>GoGame Vip</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Vip</image:caption>
+      <image:loc>https://bet943.cc/BET943-GAME-vip-levels.webp</image:loc>
+      <image:title>BET943 VIP</image:title>
+      <image:caption>BET943 Pakistan APK: VIP levels</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-bonus-v2.webp</image:loc>
-      <image:title>GoGame Bonus</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Bonus</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/feature/og-image.webp</image:loc>
-      <image:title>GoGame Social Preview</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Social Preview</image:caption>
+      <image:loc>https://bet943.cc/feature/og-image.webp</image:loc>
+      <image:title>BET943 Social Preview</image:title>
+      <image:caption>BET943 Pakistan APK: social preview</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/download-gogame</loc>
+    <loc>https://bet943.cc/download-bet943</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-register.webp</image:loc>
-      <image:title>GoGame Register</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Register</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
+      <image:title>Download BET943</image:title>
+      <image:caption>Download BET943 APK for Android</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-login.webp</image:loc>
-      <image:title>GoGame Login</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Login</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-lobby-v2.webp</image:loc>
-      <image:title>GoGame Lobby</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Lobby</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-download-app-size.webp</image:loc>
+      <image:title>BET943 App Size</image:title>
+      <image:caption>BET943 download prompt: Speed App 6.6MB and Native App 68.7MB</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/deposit-money-in-gogame</loc>
+    <loc>https://bet943.cc/bet943-register</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit.webp</image:loc>
-      <image:title>GoGame Deposit</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Deposit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-1.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 1</image:title>
-      <image:caption>Copy receiving account for GoGame EasyPaisa deposit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-2.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 2</image:title>
-      <image:caption>EasyPaisa Send Money for GoGame deposit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-3.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 3</image:title>
-      <image:caption>Choose easypaisa Transfer</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-4.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 4</image:title>
-      <image:caption>Paste receiving account in EasyPaisa</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-5.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 5</image:title>
-      <image:caption>Confirm recipient and amount</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-6.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 6</image:title>
-      <image:caption>Copy EasyPaisa Transaction ID</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-7.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 7</image:title>
-      <image:caption>Paste TID in GoGame</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-8.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 8</image:title>
-      <image:caption>Confirm TID before submit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-final.webp</image:loc>
-      <image:title>GoGame Deposit Guide Final</image:title>
-      <image:caption>GoGame deposit order submitted</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-register.webp</image:loc>
+      <image:title>BET943 Register</image:title>
+      <image:caption>BET943 register screen</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/withdraw-money-from-gogame</loc>
+    <loc>https://bet943.cc/bet943-login</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-withdraw.webp</image:loc>
-      <image:title>GoGame Withdraw</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Withdraw</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-login.webp</image:loc>
+      <image:title>BET943 Login</image:title>
+      <image:caption>BET943 login screen</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/gogame-for-pc</loc>
+    <loc>https://bet943.cc/deposit-money-in-bet943</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-hero-logo.webp</image:loc>
-      <image:title>GoGame Hero Logo</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Hero Logo</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-deposit.webp</image:loc>
+      <image:title>BET943 Deposit</image:title>
+      <image:caption>BET943 deposit screen</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-usdt-deposit-guide.webp</image:loc>
+      <image:title>BET943 USDT Guide</image:title>
+      <image:caption>BET943 USDT TRC20 deposit guide</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-discount-coupons.webp</image:loc>
+      <image:title>BET943 Coupons</image:title>
+      <image:caption>BET943 deposit discount coupons</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/contact-us</loc>
+    <loc>https://bet943.cc/withdraw-money-from-bet943</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-support.webp</image:loc>
-      <image:title>GoGame Support</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Support</image:caption>
+      <image:loc>https://bet943.cc/bet943-game-withdrawal-accounts.webp</image:loc>
+      <image:title>BET943 Withdraw</image:title>
+      <image:caption>BET943 receiving accounts for cashout</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/contact-us</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-customer-support.webp</image:loc>
+      <image:title>BET943 Support</image:title>
+      <image:caption>BET943 Message Center support</image:caption>
     </image:image>
   </url>
 </urlset>

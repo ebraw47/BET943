@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 import DownloadButton from '@/components/DownloadButton';
-import { APP_OS, APP_SIZE, BRAND_NAME, HEADER_LOGO_PATH, SITE_DOMAIN } from '@/lib/constants';
+import { APP_OS, APP_SIZE_NATIVE, APP_SIZE_SPEED, BRAND_NAME, HEADER_LOGO_PATH, SITE_DOMAIN } from '@/lib/constants';
 
 type NavItem = {
   href: string;
@@ -31,7 +31,7 @@ const MAIN_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/download-gogame',
+    href: '/download-bet943',
     label: 'Download',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -43,7 +43,25 @@ const MAIN_LINKS: NavItem[] = [
 
 const GUIDE_LINKS: NavItem[] = [
   {
-    href: '/deposit-money-in-gogame',
+    href: '/bet943-register',
+    label: 'Register',
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M18 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0ZM3 19.235v-.11a6.375 6.375 0 0 1 12.75 0v.109A12.318 12.318 0 0 1 9.374 21c-2.331 0-4.512-.645-6.374-1.766Z" />
+      </svg>
+    ),
+  },
+  {
+    href: '/bet943-login',
+    label: 'Login',
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+      </svg>
+    ),
+  },
+  {
+    href: '/deposit-money-in-bet943',
     label: 'Deposit Guide',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -52,7 +70,7 @@ const GUIDE_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/withdraw-money-from-gogame',
+    href: '/withdraw-money-from-bet943',
     label: 'Withdraw Guide',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -61,7 +79,7 @@ const GUIDE_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/gogame-for-pc',
+    href: '/bet943-for-pc',
     label: 'PC Version',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -165,17 +183,19 @@ export default function MobileNavigation() {
   }, [pathname]);
 
   useEffect(() => {
+    document.body.classList.toggle('mobile-menu-open', isOpen);
     if (!isOpen) return;
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     return () => {
       document.body.style.overflow = prev;
+      document.body.classList.remove('mobile-menu-open');
     };
   }, [isOpen]);
 
   if (!mounted) {
     return (
-      <div className="md:hidden">
+      <div className="lg:hidden">
         <button className="flex items-center text-accent p-1" aria-label="Open menu">
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="w-8 h-8" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
@@ -188,7 +208,7 @@ export default function MobileNavigation() {
   const close = () => setIsOpen(false);
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center text-accent p-1"
@@ -206,7 +226,7 @@ export default function MobileNavigation() {
           <div className="flex justify-between items-center px-5 py-4 border-b border-gray-800/80">
             <Link
               href="/"
-              className="shrink-0 flex items-center"
+              className="brand-logo shrink-0 flex items-center"
               onClick={close}
               aria-label={`${BRAND_NAME} — ${SITE_DOMAIN}`}
             >
@@ -215,7 +235,7 @@ export default function MobileNavigation() {
                 alt={BRAND_NAME}
                 width={190}
                 height={73}
-                className="h-8 w-auto"
+                className="h-8 w-auto bg-transparent"
                 unoptimized
               />
             </Link>
@@ -242,9 +262,9 @@ export default function MobileNavigation() {
 
           {/* Download CTA */}
           <div className="px-5 pt-4 pb-8 border-t border-gray-800/80 flex flex-col items-center">
-            <DownloadButton size="sm" label="DOWNLOAD GOGAME" />
+            <DownloadButton size="sm" label="DOWNLOAD BET943" />
             <p className="text-center text-gray-500 text-xs mt-3">
-              {APP_SIZE} · {APP_OS} · 18+ only
+              Speed {APP_SIZE_SPEED} · Native {APP_SIZE_NATIVE} · {APP_OS} · 18+ only
             </p>
           </div>
         </div>

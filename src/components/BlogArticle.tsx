@@ -23,7 +23,7 @@ const proseClasses = [
   '[&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-accent [&_h3]:mt-8 [&_h3]:mb-3',
   '[&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-6 [&_ul]:space-y-2',
   '[&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-6 [&_ol]:space-y-3',
-  '[&_a]:text-accent [&_a]:font-semibold [&_a:hover]:underline',
+  '[&_a:not(.download-btn)]:text-accent [&_a:not(.download-btn)]:font-semibold [&_a:not(.download-btn):hover]:underline',
   '[&_strong]:text-white',
   '[&_table]:w-full [&_table]:text-left [&_table]:text-sm [&_table]:md:text-base',
   '[&_th]:py-3 [&_th]:px-3 [&_th]:text-accent [&_th]:border-b [&_th]:border-gray-700',

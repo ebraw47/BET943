@@ -1,11 +1,11 @@
 {
-  "name": "GoGame",
-  "short_name": "GoGame",
-  "description": "GoGame guide for Pakistan. Official download, JazzCash & EasyPaisa deposits and withdrawals. 18+ only.",
+  "name": "BET943",
+  "short_name": "BET943",
+  "description": "BET943 guide for Pakistan. Official download, register, login, EasyPaisa and USDT deposits, JazzCash withdrawals. 18+ only.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050805",
-  "theme_color": "#050805",
+  "background_color": "#0c0816",
+  "theme_color": "#0c0816",
   "icons": [
     {
       "src": "/favicon.ico",
@@ -25,7 +25,7 @@
       "purpose": "any maskable"
     },
     {
-      "src": "/gogame-hero-logo.webp",
+      "src": "/bet943-game-logo.webp",
       "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any"

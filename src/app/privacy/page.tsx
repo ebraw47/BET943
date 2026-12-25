@@ -11,7 +11,7 @@ const DESCRIPTION = `How ${BRAND_NAME} (${SITE_DOMAIN}) collects, uses and prote
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  keywords: ['GoGame privacy policy', 'privacy', 'data protection', 'user privacy', 'cookies'],
+  keywords: ['BET943 privacy policy', 'privacy', 'data protection', 'user privacy', 'cookies'],
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
@@ -26,17 +26,17 @@ export const metadata: Metadata = {
 };
 
 const personalData = [
-  'Mobile phone number (for account registration and OTP)',
+  'Mobile phone number or email (for account registration and login codes)',
   'Device information (model, operating system, identifiers)',
   'IP address and approximate location',
-  'JazzCash / EasyPaisa or bank details you provide for transactions',
-  'Transaction history, Transaction IDs (TID) and payment references',
+  'EasyPaisa, JazzCash, bank or USDT details you provide for transactions',
+  'Transaction history, receipts, transaction IDs and USDT TXIDs',
   'Gameplay activity and account statistics',
 ];
 
 const usageData = [
   'Games and features you use, and time spent',
-  'Deposits and withdrawals made through JazzCash, EasyPaisa or bank',
+  'Deposits made through EasyPaisa, bank or USDT, and withdrawals to JazzCash, EasyPaisa or bank',
   'Bonuses and rewards claimed',
   'Performance data and crash reports',
   'Referral and invitation activity',
@@ -46,7 +46,7 @@ const usageData = [
 const uses = [
   `To provide and maintain the ${BRAND_NAME} service and this website`,
   'To verify identity, confirm age (18+) and prevent fraud or abuse',
-  'To process deposits and withdrawals and match TIDs to accounts',
+  'To process deposits and withdrawals and match payment references to accounts',
   'To notify you about changes, updates or account activity',
   'To provide customer support in the app Message Center',
   'To send offers or notices you have agreed to receive',
@@ -57,7 +57,7 @@ const uses = [
 const security = [
   'Encrypted connections (SSL/TLS) for data in transit',
   'Access controls and authentication for systems that hold personal data',
-  'Your JazzCash / EasyPaisa PIN is entered only in the wallet app and is never requested by us',
+  'Your EasyPaisa / JazzCash PIN is entered only in the wallet app and is never requested by us',
   'Monitoring and updates to address security issues',
 ];
 
@@ -102,7 +102,7 @@ export default function PrivacyPolicyPage() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Privacy Policy</h1>
-            <p className="text-lg text-gray-400">Last Updated: November 26, 2026</p>
+            <p className="text-lg text-gray-400">Last Updated: December 25, 2026</p>
           </div>
 
           <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
@@ -165,10 +165,11 @@ export default function PrivacyPolicyPage() {
               <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Payment Information</h2>
               <div className="bg-primary rounded-xl p-6 mb-8">
                 <p className="text-gray-300 mb-4">
-                  When you deposit or withdraw using JazzCash, EasyPaisa or bank transfer, payments are
-                  handled by those providers under their own terms and privacy policies. We keep only the
-                  information needed to credit your account, process withdrawals, resolve disputes and
-                  prevent fraud, such as amounts, times, account references and TIDs.
+                  When you deposit using EasyPaisa, bank transfer or USDT, or withdraw to JazzCash,
+                  EasyPaisa or bank, payments are handled by those providers under their own terms and
+                  privacy policies. We keep only the information needed to credit your account, process
+                  withdrawals, resolve disputes and prevent fraud, such as amounts, times, account
+                  references, receipts and TXIDs.
                 </p>
                 <p className="text-gray-300">
                   We never ask for your wallet PIN, OTP or password. If someone claiming to be from{' '}
@@ -189,7 +190,7 @@ export default function PrivacyPolicyPage() {
                 <p className="text-gray-300 mb-4">We may share limited data with:</p>
                 <BulletList
                   items={[
-                    'Payment providers (JazzCash, EasyPaisa, banks) to process transactions',
+                    'Payment providers (EasyPaisa, JazzCash, banks and USDT networks) to process transactions',
                     'Analytics tools that help us understand and improve performance',
                     'Support and security tools that help us assist you and prevent abuse',
                   ]}
@@ -280,17 +281,17 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <ul className="space-y-3 text-gray-300">
                   <li>
-                    <strong className="text-white mr-2">Email:</strong>
+                    <strong className="text-white mr-2">Email: </strong>
                     <Link href="/contact-us" className="text-accent hover:underline">Contact Us</Link>
                   </li>
                   <li>
-                    <strong className="text-white mr-2">Website:</strong>
+                    <strong className="text-white mr-2">Website: </strong>
                     <a href={SITE_URL} className="text-accent hover:underline">
                       {SITE_DOMAIN}
                     </a>
                   </li>
                   <li>
-                    <strong className="text-white mr-2">Support:</strong>
+                    <strong className="text-white mr-2">Support: </strong>
                     <Link href="/contact-us" className="text-accent hover:underline">
                       Visit the Contact Us page
                     </Link>

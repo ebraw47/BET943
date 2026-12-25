@@ -7,17 +7,17 @@ import { BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/contact-us`;
 const TITLE = `Contact ${BRAND_NAME} Support | Help & Questions`;
-const DESCRIPTION = `Contact ${BRAND_NAME} at ${SUPPORT_EMAIL} for help with deposits, TID issues, withdrawals, login or privacy questions. Adults 18+ only.`;
+const DESCRIPTION = `Contact ${BRAND_NAME} at ${SUPPORT_EMAIL} for help with deposits, withdrawals, login or privacy questions. Adults 18+ only.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   keywords: [
-    'contact GoGame',
-    'GoGame support',
-    'GoGame help',
-    'GoGame deposit support',
-    'GoGame withdrawal support',
+    'contact BET943',
+    'BET943 support',
+    'BET943 help',
+    'BET943 deposit support',
+    'BET943 withdrawal support',
   ],
   openGraph: {
     title: TITLE,
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     siteName: BRAND_NAME,
     type: 'website',
-    images: [{ url: `${SITE_URL}/gogame-support.webp`, alt: `${BRAND_NAME} support` }],
+    images: [{ url: `${SITE_URL}/bet943-game-customer-support.webp`, alt: `${BRAND_NAME} support` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: TITLE,
     description: DESCRIPTION,
-    images: [`${SITE_URL}/gogame-support.webp`],
+    images: [`${SITE_URL}/bet943-game-customer-support.webp`],
   },
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
@@ -40,14 +40,14 @@ export const metadata: Metadata = {
 const helpLinks = [
   {
     title: 'Deposit Help',
-    text: 'QR scan, TID and delayed credit tips.',
-    href: '/deposit-money-in-gogame',
+    text: 'EasyPaisa, bank, USDT and delayed credit tips.',
+    href: '/deposit-money-in-bet943',
     cta: 'Deposit Guide',
   },
   {
     title: 'Withdraw Help',
     text: 'Requirements, delays and scam warnings.',
-    href: '/withdraw-money-from-gogame',
+    href: '/withdraw-money-from-bet943',
     cta: 'Withdraw Guide',
   },
   {
@@ -61,7 +61,7 @@ const helpLinks = [
 const includeList = [
   'Your registered +92 mobile number (never your password, PIN or OTP)',
   'A short description of the problem',
-  'For payments: amount, date and time, method and the Transaction ID (TID)',
+  'For payments: amount, date and time, method, receipt and any transaction ID or USDT TXID',
   'A screenshot of the receipt or error message',
 ];
 
@@ -122,7 +122,7 @@ export default function Contact() {
             <div className="grid md:grid-cols-3 gap-6 items-center">
               <div className="relative w-40 h-72 mx-auto rounded-xl overflow-hidden border border-gray-700">
                 <Image
-                  src="/gogame-support.webp"
+                  src="/bet943-game-customer-support.webp"
                   alt={`${BRAND_NAME} support screen`}
                   fill
                   sizes="160px"

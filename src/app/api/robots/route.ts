@@ -1,21 +1,27 @@
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-  const baseUrl = 'https://gogame-pk.pk';
+  const baseUrl = 'https://bet943.cc';
 
-  const robotsTxt = `# robots.txt for gogame-pk.pk
+  const robotsTxt = `# robots.txt for bet943.cc
 
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-Allow: /download-gogame
-Allow: /deposit-money-in-gogame
-Allow: /withdraw-money-from-gogame
-Allow: /gogame-for-pc
+Allow: /download-bet943
+Allow: /bet943-register
+Allow: /bet943-login
+Allow: /deposit-money-in-bet943
+Allow: /withdraw-money-from-bet943
+Allow: /bet943-for-pc
 Allow: /about-us
 Allow: /blog
+Allow: /blog/bet943-app-review-2026
+Allow: /blog/bet943-bonus-vip-guide
+Allow: /blog/is-bet943-safe-legal-pakistan
+Allow: /blog/how-to-use-bet943-app-pakistan-guide
 Allow: /contact-us
 Allow: /privacy
 Allow: /disclaimer

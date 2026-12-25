@@ -6,8 +6,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import DeferredStyles from "@/components/DeferredStyles";
 import ScrollToTopWrapper from "@/components/ScrollToTopWrapper";
+import StickyCta from "@/components/StickyCta";
 import WebVitalsTracker from "@/components/WebVitalsTracker";
-import { BRAND_NAME, FACEBOOK_URL, LOGO_PATH, SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
+import { BRAND_NAME, LOGO_PATH, SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -21,7 +22,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
-  themeColor: "#050805",
+  themeColor: "#0c0816",
   viewportFit: "cover",
   interactiveWidget: "resizes-visual",
 };
@@ -29,22 +30,23 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "GoGame Pakistan Free Download Official APK 2026",
-    template: "%s | GoGame"
+    default: "BET943 APK Download Pakistan 2026 | Official Bet943 Game",
+    template: "%s | BET943"
   },
-  description: "GoGame 2026 — Download GoGame APK for Android. Slots, cards, VIP & check-in rewards, JazzCash & EasyPaisa deposits and withdrawals in Pakistan.",
+  description: "BET943 2026 — Download the official BET943 APK for Android. Slots, cards, fishing, Aviator, VIP & SVIP rewards, EasyPaisa, bank and USDT deposits, JazzCash withdrawals in Pakistan.",
   keywords: [
-    "GoGame",
-    "GoGame APK",
-    "GoGame download",
-    "GoGame Pakistan",
-    "Go Game",
-    "GoGame JazzCash",
-    "GoGame EasyPaisa",
-    "GoGame 2026",
-    "gogame-pk.pk"
+    "BET943",
+    "Bet943",
+    "Bet 943",
+    "BET943 APK",
+    "BET943 download",
+    "BET943 Game",
+    "BET943 Pakistan",
+    "BET943 register",
+    "BET943 login",
+    "bet943.cc"
   ],
-  authors: [{ name: "GoGame Team" }],
+  authors: [{ name: "BET943 Team" }],
   creator: BRAND_NAME,
   publisher: BRAND_NAME,
   robots: {
@@ -79,8 +81,8 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "GoGame Pakistan Free Download Official APK 2026",
-    description: "Download GoGame APK. Play slots & cards, claim check-in rewards, deposit via JazzCash & EasyPaisa.",
+    title: "BET943 APK Download Pakistan 2026 | Official Bet943 Game",
+    description: "Download BET943 APK. Play slots, cards, fishing and Aviator. Register, deposit via EasyPaisa, bank or USDT, and withdraw to JazzCash or EasyPaisa.",
     url: SITE_URL,
     siteName: BRAND_NAME,
     locale: "en_US",
@@ -90,26 +92,26 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/feature/og-image.webp`,
         width: 512,
         height: 512,
-        alt: "GoGame - Official Gaming APK Pakistan",
+        alt: "BET943 - Official Gaming APK Pakistan",
       },
       {
         url: `${SITE_URL}/feature/og-image-square.webp`,
         width: 512,
         height: 512,
-        alt: "GoGame - Official Gaming APK Pakistan",
+        alt: "BET943 - Official Gaming APK Pakistan",
       }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GoGame Pakistan Free Download Official APK 2026",
-    description: "Download GoGame APK. Slots, cards, check-in rewards, JazzCash & EasyPaisa.",
+    title: "BET943 APK Download Pakistan 2026 | Official Bet943 Game",
+    description: "Download BET943 APK. Slots, cards, fishing, Aviator, VIP rewards, EasyPaisa and USDT.",
     images: [
       {
         url: `${SITE_URL}/feature/twitter-card.webp`,
         width: 512,
         height: 512,
-        alt: "GoGame - Official Gaming APK Pakistan",
+        alt: "BET943 - Official Gaming APK Pakistan",
       }
     ],
   },
@@ -130,12 +132,12 @@ export default function RootLayout({
         <meta name="apple-mobile-web-app-status-bar-style" content="black" />
         <meta name="geo.region" content="PK" />
         <meta name="geo.placename" content="Pakistan" />
-        <link rel="icon" href="/favicon.svg?v=7" type="image/svg+xml" />
-        <link rel="icon" href="/favicon.ico?v=7" sizes="any" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=7" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=7" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7" sizes="180x180" />
-        <link rel="shortcut icon" href="/favicon.ico?v=7" />
+        <link rel="icon" href="/favicon.svg?v=8" type="image/svg+xml" />
+        <link rel="icon" href="/favicon.ico?v=8" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=8" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=8" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8" sizes="180x180" />
+        <link rel="shortcut icon" href="/favicon.ico?v=8" />
 
         <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
@@ -170,10 +172,10 @@ export default function RootLayout({
         className={`${poppins.className} antialiased bg-primary text-white min-h-screen flex flex-col`}
         style={{
           backgroundImage:
-            "radial-gradient(circle at 15% 10%, rgba(168, 230, 58, 0.07) 0%, transparent 42%), radial-gradient(circle at 85% 0%, rgba(20, 80, 30, 0.18) 0%, transparent 45%)",
+            "radial-gradient(circle at 15% 10%, rgba(240, 32, 200, 0.12) 0%, transparent 42%), radial-gradient(circle at 85% 0%, rgba(90, 20, 120, 0.22) 0%, transparent 45%)",
           backgroundAttachment: "fixed",
           minHeight: "100vh",
-          backgroundColor: "#050805",
+          backgroundColor: "#0c0816",
         }}
         suppressHydrationWarning
       >
@@ -184,6 +186,7 @@ export default function RootLayout({
         </main>
         <DeferredStyles />
         <Footer />
+        <StickyCta />
         <ScrollToTopWrapper />
         <WebVitalsTracker />
         
@@ -196,6 +199,7 @@ export default function RootLayout({
               "@type": "Organization",
               "@id": `${SITE_URL}/#organization`,
               "name": BRAND_NAME,
+              "alternateName": ["Bet943", "Bet 943", "BET943 Game"],
               "url": SITE_URL,
               "logo": {
                 "@type": "ImageObject",
@@ -203,7 +207,7 @@ export default function RootLayout({
                 "width": 512,
                 "height": 512
               },
-              "description": "GoGame is Pakistan's real-money gaming APK with slots, cards, check-in rewards, VIP tasks, and JazzCash & EasyPaisa deposits and withdrawals.",
+              "description": "BET943 is Pakistan's real-money gaming APK with slots, cards, fishing, Aviator, VIP and SVIP rewards, EasyPaisa, bank and USDT deposits, and JazzCash withdrawals.",
               "areaServed": { "@type": "Country", "name": "Pakistan", "alternateName": "PK" },
               "contactPoint": {
                 "@type": "ContactPoint",
@@ -212,8 +216,7 @@ export default function RootLayout({
                 "url": `${SITE_URL}/contact-us`,
                 "areaServed": "PK",
                 "availableLanguage": ["English", "Urdu"]
-              },
-              "sameAs": [FACEBOOK_URL]
+              }
             })
           }}
         />
