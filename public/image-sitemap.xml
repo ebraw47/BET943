@@ -6,22 +6,62 @@
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
       <image:title>BET943 Logo</image:title>
-      <image:caption>BET943 Pakistan APK: official logo</image:caption>
+      <image:caption>BET943 Pakistan APK official logo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-cc-header-desktop-220x65.webp</image:loc>
+      <image:title>BET943 Header Logo</image:title>
+      <image:caption>BET943.cc header logo</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-home-screen.webp</image:loc>
       <image:title>BET943 Lobby</image:title>
-      <image:caption>BET943 Pakistan APK: game lobby</image:caption>
+      <image:caption>BET943 game lobby with Hot games and Aviator</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-register.webp</image:loc>
+      <image:title>BET943 Register</image:title>
+      <image:caption>BET943 register screen with +92 phone number</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-login.webp</image:loc>
+      <image:title>BET943 Login</image:title>
+      <image:caption>BET943 login screen with password and code login</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-deposit.webp</image:loc>
+      <image:title>BET943 Deposit</image:title>
+      <image:caption>BET943 deposit screen with EasyPaisa, bank and USDT</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-usdt-deposit-guide.webp</image:loc>
+      <image:title>BET943 USDT Guide</image:title>
+      <image:caption>BET943 USDT TRC20 deposit guide</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-withdrawal-accounts.webp</image:loc>
+      <image:title>BET943 Withdraw</image:title>
+      <image:caption>BET943 receiving accounts for JazzCash, EasyPaisa and bank</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bet943.cc/BET943-GAME-vip-levels.webp</image:loc>
       <image:title>BET943 VIP</image:title>
-      <image:caption>BET943 Pakistan APK: VIP levels</image:caption>
+      <image:caption>BET943 VIP levels and weekly salary</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-security-center.webp</image:loc>
+      <image:title>BET943 Security Center</image:title>
+      <image:caption>BET943 Security Center with withdrawal password and biometrics</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-customer-support.webp</image:loc>
+      <image:title>BET943 Support</image:title>
+      <image:caption>BET943 Message Center customer support</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bet943.cc/feature/og-image.webp</image:loc>
       <image:title>BET943 Social Preview</image:title>
-      <image:caption>BET943 Pakistan APK: social preview</image:caption>
+      <image:caption>BET943 Pakistan APK social preview</image:caption>
     </image:image>
   </url>
   <url>
@@ -36,13 +76,18 @@
       <image:title>BET943 App Size</image:title>
       <image:caption>BET943 download prompt: Speed App 6.6MB and Native App 68.7MB</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-home-screen.webp</image:loc>
+      <image:title>BET943 After Install</image:title>
+      <image:caption>BET943 lobby after installing the official APK</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://bet943.cc/bet943-register</loc>
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-register.webp</image:loc>
       <image:title>BET943 Register</image:title>
-      <image:caption>BET943 register screen</image:caption>
+      <image:caption>Register on BET943 with +92 phone or email</image:caption>
     </image:image>
   </url>
   <url>
@@ -50,7 +95,12 @@
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-login.webp</image:loc>
       <image:title>BET943 Login</image:title>
-      <image:caption>BET943 login screen</image:caption>
+      <image:caption>Log in to BET943 with password, code or biometrics</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-biometric-link.webp</image:loc>
+      <image:title>BET943 Biometric Login</image:title>
+      <image:caption>BET943 Face ID or fingerprint link on the same device</image:caption>
     </image:image>
   </url>
   <url>
@@ -58,12 +108,12 @@
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-deposit.webp</image:loc>
       <image:title>BET943 Deposit</image:title>
-      <image:caption>BET943 deposit screen</image:caption>
+      <image:caption>Deposit in BET943 with EasyPaisa, bank or USDT</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-usdt-deposit-guide.webp</image:loc>
       <image:title>BET943 USDT Guide</image:title>
-      <image:caption>BET943 USDT TRC20 deposit guide</image:caption>
+      <image:caption>BET943 USDT TRC20 deposit instructions</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bet943.cc/BET943-GAME-discount-coupons.webp</image:loc>
@@ -76,7 +126,178 @@
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-withdrawal-accounts.webp</image:loc>
       <image:title>BET943 Withdraw</image:title>
-      <image:caption>BET943 receiving accounts for cashout</image:caption>
+      <image:caption>Withdraw from BET943 to JazzCash, EasyPaisa or bank</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/bet943-for-pc</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
+      <image:title>BET943 for PC</image:title>
+      <image:caption>Play BET943 on PC with an Android emulator</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-home-screen.webp</image:loc>
+      <image:title>BET943 PC Lobby</image:title>
+      <image:caption>BET943 lobby running on an Android emulator</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/about-us</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
+      <image:title>About BET943</image:title>
+      <image:caption>About the BET943 Pakistan guide site</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/blog</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/feature/og-image.webp</image:loc>
+      <image:title>BET943 Blog</image:title>
+      <image:caption>BET943 reviews, bonus and safety guides</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
+      <image:title>BET943 Logo</image:title>
+      <image:caption>BET943 official logo on the blog</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/blog/bet943-app-review-2026</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-home-screen.webp</image:loc>
+      <image:title>BET943 Review Lobby</image:title>
+      <image:caption>BET943 app review lobby screenshot</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-register.webp</image:loc>
+      <image:title>BET943 Review Register</image:title>
+      <image:caption>BET943 register screen in the 2026 review</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-deposit.webp</image:loc>
+      <image:title>BET943 Review Deposit</image:title>
+      <image:caption>BET943 deposit screen in the 2026 review</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-vip-levels.webp</image:loc>
+      <image:title>BET943 Review VIP</image:title>
+      <image:caption>BET943 VIP levels in the 2026 review</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-security-center.webp</image:loc>
+      <image:title>BET943 Review Security</image:title>
+      <image:caption>BET943 Security Center in the 2026 review</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-customer-support.webp</image:loc>
+      <image:title>BET943 Review Support</image:title>
+      <image:caption>BET943 Message Center in the 2026 review</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/blog/bet943-bonus-vip-guide</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-promotions.webp</image:loc>
+      <image:title>BET943 Promotions</image:title>
+      <image:caption>BET943 promo screen with Event, VIP and SVIP</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-register.webp</image:loc>
+      <image:title>BET943 Bonus Register</image:title>
+      <image:caption>BET943 register banners for invite and deposit offers</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-discount-coupons.webp</image:loc>
+      <image:title>BET943 Coupons</image:title>
+      <image:caption>BET943 deposit discount coupons</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-lucky-draw.webp</image:loc>
+      <image:title>BET943 Lucky Draw</image:title>
+      <image:caption>BET943 lucky draw reward screen</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-surprise-gift-claim.webp</image:loc>
+      <image:title>BET943 Surprise Gift</image:title>
+      <image:caption>BET943 surprise gift claim screen</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-vip-levels.webp</image:loc>
+      <image:title>BET943 VIP Levels</image:title>
+      <image:caption>BET943 VIP salary and level-up rewards</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-svip-level.webp</image:loc>
+      <image:title>BET943 SVIP</image:title>
+      <image:caption>BET943 SVIP level screen</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-invite-link-rewards.webp</image:loc>
+      <image:title>BET943 Invite Rewards</image:title>
+      <image:caption>BET943 invite link rewards tasks</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-reward-today-gift.webp</image:loc>
+      <image:title>BET943 Today Gift</image:title>
+      <image:caption>BET943 today gift reward screen</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/blog/is-bet943-safe-legal-pakistan</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-home-screen.webp</image:loc>
+      <image:title>BET943 Safety Lobby</image:title>
+      <image:caption>BET943 lobby used in the safety guide</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-security-center.webp</image:loc>
+      <image:title>BET943 Safety Security</image:title>
+      <image:caption>Set withdrawal password and review linked login methods</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-customer-support.webp</image:loc>
+      <image:title>BET943 Safety Support</image:title>
+      <image:caption>Use in-app Message Center instead of random support numbers</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/blog/how-to-use-bet943-app-pakistan-guide</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-register.webp</image:loc>
+      <image:title>BET943 How To Register</image:title>
+      <image:caption>Register in the BET943 app with +92 or email</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-login.webp</image:loc>
+      <image:title>BET943 How To Login</image:title>
+      <image:caption>Log in to BET943 with password or code</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-home-screen.webp</image:loc>
+      <image:title>BET943 How To Lobby</image:title>
+      <image:caption>BET943 lobby after login</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/BET943-GAME-security-center.webp</image:loc>
+      <image:title>BET943 How To Security</image:title>
+      <image:caption>Open Security Center after first login</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-deposit.webp</image:loc>
+      <image:title>BET943 How To Deposit</image:title>
+      <image:caption>Deposit with EasyPaisa, bank or USDT</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-withdrawal-accounts.webp</image:loc>
+      <image:title>BET943 How To Withdraw</image:title>
+      <image:caption>Bind a receiving account before cashout</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-customer-support.webp</image:loc>
+      <image:title>BET943 How To Support</image:title>
+      <image:caption>Open Message Center for official support</image:caption>
     </image:image>
   </url>
   <url>
@@ -84,7 +305,23 @@
     <image:image>
       <image:loc>https://bet943.cc/bet943-game-customer-support.webp</image:loc>
       <image:title>BET943 Support</image:title>
-      <image:caption>BET943 Message Center support</image:caption>
+      <image:caption>Contact BET943 through Message Center</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/privacy</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
+      <image:title>BET943 Privacy</image:title>
+      <image:caption>BET943 privacy policy</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bet943.cc/disclaimer</loc>
+    <image:image>
+      <image:loc>https://bet943.cc/bet943-game-logo.webp</image:loc>
+      <image:title>BET943 Disclaimer</image:title>
+      <image:caption>BET943 disclaimer for adults 18+</image:caption>
     </image:image>
   </url>
 </urlset>

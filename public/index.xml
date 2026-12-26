@@ -2,10 +2,14 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://bet943.cc/sitemap.xml</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://bet943.cc/image-sitemap.xml</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://bet943.cc/image-index.xml</loc>
+    <lastmod>2026-12-26</lastmod>
   </sitemap>
 </sitemapindex>

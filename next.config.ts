@@ -87,6 +87,8 @@ const nextConfig: NextConfig = {
       },
       // SEO / crawler aliases (index.xml is served from public/index.xml)
       { source: "/sitemap_index.xml", destination: "/sitemap-index.xml" },
+      { source: "/sitemap-image.xml", destination: "/image-sitemap.xml" },
+      { source: "/image_sitemap.xml", destination: "/image-sitemap.xml" },
     ];
   },
 
