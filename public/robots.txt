@@ -63,8 +63,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://bet943.cc/index.xml
 Sitemap: https://bet943.cc/sitemap-index.xml
-Sitemap: https://bet943.cc/sitemap.xml
-Sitemap: https://bet943.cc/image-sitemap.xml
-Sitemap: https://bet943.cc/image-index.xml

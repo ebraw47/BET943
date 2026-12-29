@@ -68,11 +68,7 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: ${baseUrl}/index.xml
 Sitemap: ${baseUrl}/sitemap-index.xml
-Sitemap: ${baseUrl}/sitemap.xml
-Sitemap: ${baseUrl}/image-sitemap.xml
-Sitemap: ${baseUrl}/image-index.xml
 `;
 
   return new NextResponse(robotsTxt, {

@@ -85,10 +85,12 @@ const nextConfig: NextConfig = {
         source: "/.well-known/:path*",
         destination: "/.well-known/:path*",
       },
-      // SEO / crawler aliases (index.xml is served from public/index.xml)
+      // SEO / crawler aliases. Main map is sitemap-index.xml with two children.
       { source: "/sitemap_index.xml", destination: "/sitemap-index.xml" },
+      { source: "/sitemap.xml", destination: "/index.xml" },
       { source: "/sitemap-image.xml", destination: "/image-sitemap.xml" },
       { source: "/image_sitemap.xml", destination: "/image-sitemap.xml" },
+      { source: "/image-index.xml", destination: "/image-sitemap.xml" },
     ];
   },
 
